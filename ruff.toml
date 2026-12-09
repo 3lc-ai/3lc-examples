@@ -6,7 +6,7 @@ include = [
 
 line-length = 120
 indent-width = 4
-target-version = "py39"
+target-version = "py311"
 
 [lint]
 select = [
@@ -16,6 +16,12 @@ select = [
     "UP",
     "SIM",
     "I",
+]
+ignore = [
+    # zip strictness is decided per call, and strict= would clutter the tutorials.
+    "B905",
+    # Deprecated in ruff: the X | Y form in isinstance is slower than a tuple.
+    "UP038",
 ]
 
 [lint.isort]
