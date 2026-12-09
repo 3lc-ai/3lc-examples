@@ -5,7 +5,8 @@ from __future__ import annotations
 import abc
 import math
 import warnings
-from typing import Any, Callable, Literal
+from collections.abc import Callable
+from typing import Any, Literal
 
 import fpsample
 import numpy as np
